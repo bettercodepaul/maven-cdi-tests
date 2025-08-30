@@ -5,8 +5,8 @@
          http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>de.bcxp</groupId>
-    <artifactId>maven-cdi-tests</artifactId>
+    <groupId>com.example</groupId>
+    <artifactId>test-integration-example</artifactId>
     <version>1.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
@@ -14,8 +14,8 @@
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <junit.version>5.13.4</junit.version>
-        <weld.version>5.0.1.Final</weld.version>
+        <junit.version>5.10.0</junit.version>
+        <weld.version>5.1.0.Final</weld.version>
         <cdi.version>4.0.1</cdi.version>
     </properties>
 
@@ -71,7 +71,6 @@
                 <groupId>org.jboss.weld</groupId>
                 <artifactId>weld-junit5</artifactId>
                 <version>${weld.version}</version>
-                <scope>test</scope>
             </dependency>
         </dependencies>
     </dependencyManagement>
